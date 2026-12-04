@@ -4,7 +4,7 @@ date: "2026-12-04"
 description: "Mojoliciousのテンプレートを残したまま、TSXで書いた「読んだ」ボタンを1行で埋め込む。BarefootJSで部分導入する手順と、その確認です。"
 image: "/blog/2026-12-04-barefootjs-perl-island/demo.png"
 tags: ["perl", "mojolicious", "barefootjs", "advent-calendar"]
-published: false
+published: true
 ---
 
 [Perl Advent Calendar 2026](https://qiita.com/advent-calendar/2026/perl) の4日目の記事です。
@@ -28,14 +28,14 @@ Reactを利用してSPA構成で動かすのでしょうか？
 
 いえ、SSRです。私は日本人なので、情報を遅延して見せるよりも、即時に見せたいです。ページの主要コンテンツであり、サーバー側でわかりきった状態であれば、サーバー側で値を埋めてレンダリングすべきだと思います。
 
-(もちろん、現実はより複雑で、例えば、SEO不要 & ログイン必須のアプリであれば、SPAで十分だと思います。チームメンバーの得意技術に依ることもあるでしょう。そもそも、遅延は良くないと言いながら、この記事の提出に遅刻をしました😊）
+（もちろん、現実はより複雑で、例えば、SEO不要 & ログイン必須のアプリであれば、SPAで十分だと思います。チームメンバーの得意技術に依ることもあるでしょう。そもそも、遅延は良くないと言いながら、この記事の提出に遅刻をしました😊）
 
 
 ## UIコンポーネントはTSXで書きたい
 
 Perlのテンプレートで、再利用可能な部品をいくらか作ることができます。が、それでも、私はUI部品はTSXで書きたいです。見た目と振る舞いを1か所に閉じ込めた**完全なUI部品**が作れるからです。
 
-以下は既読のトグルするボタンコンポーネントです。書き込みは `createMutation` に任せています。`save()` を呼んだときだけPOSTし、送信中は `save.isPending()` でボタンを押せなくし、失敗したら表示を戻します。こういったフロントエンドでの振る舞いを、TSXなら完全に記述できます。
+以下は既読をトグルするボタンコンポーネントです。書き込みは `createMutation` に任せています。`save()` を呼んだときだけPOSTし、送信中は `save.isPending()` でボタンを押せなくし、失敗したら表示を戻します。こういったフロントエンドでの振る舞いを、TSXなら完全に記述できます。
 
 ```tsx
 'use client'
@@ -65,7 +65,7 @@ export function ReadToggle(props: { id: number; read: boolean }) {
 
 <div class="article-media" style="position:relative;width:100%;padding-top:calc(56.25% + 45px)"><iframe src="https://slide.community/embed/@kfly8/perl-meets-tsx-islands/3" title="Perl meets TSX islands" loading="lazy" width="960" height="585" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0" allowfullscreen></iframe></div>
 
-TSXを動かすために、Next.js, Tanstack Start といったNode.js の層を追加するのでしょうか？
+TSXを動かすために、Next.js、TanStack StartといったNode.jsの層を追加するのでしょうか？
 
 いえ、追加しません。私は日本人なので、無駄を省きたいと思っています。禅の哲学です。
 
@@ -117,6 +117,6 @@ push @{ app->renderer->paths }, app->home->child('dist/templates');
 
 ## おわりに
 
-SPA、SSR with Node.js を利用せず、Perlアプリに部品的にTSXを利用する第三の選択肢、BarefootJSの提案でした。
+SPA、SSR with Node.js を利用せず、Perlアプリに部分的にTSXを利用する第三の選択肢、BarefootJSの提案でした。
 
 5日目の記事もお楽しみに！
