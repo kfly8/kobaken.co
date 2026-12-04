@@ -2,7 +2,7 @@
 title: "Perl meets TSX islands"
 date: "2026-12-04"
 description: "Mojoliciousのテンプレートを残したまま、TSXで書いた「読んだ」ボタンを1行で埋め込む。BarefootJSで部分導入する手順と、その確認です。"
-image: "/blog/2026-12-04-barefootjs-perl-island/demo.png"
+image: "/blog/2026-12-04-barefootjs-perl-island/og.png"
 tags: ["perl", "mojolicious", "barefootjs", "advent-calendar"]
 published: true
 ---
