@@ -119,4 +119,4 @@ push @{ app->renderer->paths }, app->home->child('dist/templates');
 
 SPA、SSR with Node.js を利用せず、Perlアプリに部分的にTSXを利用する第三の選択肢、BarefootJSの提案でした。
 
-5日目の記事もお楽しみに！
+5日目は [@John_7701](https://x.com/John_7701) さんの「日本語で書ける DSL を正規表現だけで作ったら、どこで壊れるか」です。お楽しみに！
