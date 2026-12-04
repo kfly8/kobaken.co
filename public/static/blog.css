@@ -117,11 +117,38 @@
 }
 
 .blog-article .body code {
-  font-family: monospace;
+  /* A lone generic `monospace` makes browsers shrink code to 13px; naming
+     real fonts first keeps it at the body size. */
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9em;
   background: var(--color-text-sub);
   color: var(--color-background);
   padding: 0.1em 0.4em;
   border-radius: 4px;
+}
+
+/* A code block reads as one quiet panel, not a stack of inline chips. */
+.blog-article .body pre {
+  margin: 1.2em 0;
+  padding: 1em 1.2em;
+  overflow-x: auto;
+  border: 1px solid var(--color-text-sub);
+  border-radius: 4px;
+  line-height: 1.6;
+}
+
+.blog-article .body pre code {
+  background: none;
+  color: inherit;
+  padding: 0;
+  border-radius: 0;
+}
+
+.blog-article .body blockquote {
+  margin: 1.2em 0;
+  padding-left: 1em;
+  border-left: 3px solid var(--color-text-sub);
+  color: var(--color-text-sub);
 }
 
 .blog-article .body > iframe,

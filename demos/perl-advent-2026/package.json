@@ -1,0 +1,15 @@
+{
+  "name": "perl-advent-2026",
+  "scripts": {
+    "build": "vite build"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@barefootjs/client": "^0.42.0",
+    "@barefootjs/jsx": "^0.42.0",
+    "@barefootjs/mojolicious": "^0.42.0",
+    "@barefootjs/vite": "^0.42.0",
+    "vite": "^6.4.6"
+  },
+  "private": true
+}

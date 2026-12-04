@@ -1,0 +1,10 @@
+% layout 'default';
+<h1>Perl Advent Calendar</h1>
+<ul class="entries">
+% for my $e (@$entries) {
+  <li>
+    <span><%= $e->{title} %></span>
+    <%= bf->island('ReadToggle', id => $e->{id}, read => $e->{read}) %>
+  </li>
+% }
+</ul>

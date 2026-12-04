@@ -1,0 +1,5 @@
+dist/
+.peitho/
+.build/
+layouts/demo.html
+assets/

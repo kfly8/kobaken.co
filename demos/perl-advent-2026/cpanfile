@@ -1,0 +1,2 @@
+requires 'Mojolicious', '9.0';
+requires 'Mojolicious::Plugin::BarefootJS', '0.42.0';
