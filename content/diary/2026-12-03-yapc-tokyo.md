@@ -93,7 +93,7 @@ tokuhiromさんのmutsuのトークの中で、同時期にRakuの実装がmutsu
 
 5つ書いたので、ここまでにする。改めて、YAPC::Tokyo 2026 ありがとうございました。
 
-YAPC::Japan が、[現状の運営体制で同内容、同規模開催は最後という話](https://blog.perlassociation.org/entry/2026/08/26/100000)があるが、おつかれさまでした。運営した人は、のんびり過ごしてほしい。
+YAPC::Japan が、[現状の運営体制で同内容、同規模開催は最後と告知されていた](https://blog.perlassociation.org/entry/2026/08/26/100000)。おつかれさまでした。運営した人は、のんびり過ごしてほしい。
 
 「現状の〜」といった前置きは、karupanerura、papix、xtetsuji が入れたに違いないと思う。技術コミュニティに関わる人に残されている課題だと思っている。
 
