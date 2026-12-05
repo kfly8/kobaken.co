@@ -99,6 +99,6 @@ YAPC::Japan が、[現状の運営体制で同内容、同規模開催は最後�
 
 何かしらできることを引き続きやっていきたい。[がんばろう！](https://x.com/mad_p/status/2126905964783956326)
 
-- [YAPC::Japan のイベントページ（connpass）](https://yapcjapan.connpass.com/event/414188/)
-- [神奈川Perl Mongers のイベントページ（connpass）](https://kanagawapm.connpass.com/event/410635/)
+- [「YAPC::Japanの次」の話をしよう（connpass）](https://yapcjapan.connpass.com/event/414188/)
+- [Kanagawa.pm #1（connpass）](https://kanagawapm.connpass.com/event/410635/)
 
