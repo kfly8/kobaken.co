@@ -1,7 +1,7 @@
 ---
 title: "YAPC::Tokyo 2026 に参加した"
 date: "2026-12-03"
-description: "撤収作業のさなか、最後の最後にLarryへ声をかけた。返ってきたのは、たった一言だった。"
+description: "撤収作業のさなか、最後の最後にLarryへ声をかけた。返ってきた言葉は"
 image: "/diary/2026-12-03-yapc-tokyo/og.png"
 tags: ["yapc"]
 published: true
