@@ -1,10 +1,10 @@
 ---
 title: "YAPC::Tokyo 2026 に参加した"
 date: "2026-12-03"
-description: "TODO"
+description: "撤収作業のさなか、最後の最後にLarryへ声をかけた。返ってきたのは、たった一言だった。"
 image: "/diary/2026-12-03-yapc-tokyo/og.png"
 tags: ["yapc"]
-published: false
+published: true
 ---
 
 11/27(金)〜11/29(日)にかけて、[YAPC::Tokyo 2026](https://yapcjapan.org/2026tokyo/) に参加した。何はともあれ、運営した[スタッフの方々](https://yapcjapan.org/2026tokyo/#staff)、本当にありがとうございました！
@@ -52,9 +52,9 @@ The Perl Conference 2019 in Pittsburgh（[参加記](https://tech.mobilefactory.
 <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 
 
-## 「10人集まって話したら、それでYAPC」by gugod
+## 10人集まって話したら、それでYAPC by gugod
 
-gugodとあなぐらくんと話している時に、gugodが👇こんなことを言っていた。ディープなトピックが話せて良いと。あなぐらくんも印象に残ったようだけれど、私も印象に残った。昔、温泉でハッカソンをやっていたのを思い出した。どこか温泉行きたい。
+gugodとあなぐらくんと話している時に、gugodが👇こんなことを言っていた。ディープなトピックが話せて良いと。あなぐらくんも印象に残ったようだけれど、自分も印象に残った。昔、温泉でハッカソンをやっていたのを思い出した。どこか温泉行きたい。
 
 <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">gugodさんが「2部屋借りて10人くらい集まって話すだけでYAPC」みたいなことを言われててすごいよかった</p>&mdash; 八雲アナグラ (@AnaTofuZ) <a href="https://x.com/AnaTofuZ/status/2127038369792462909?ref_src=twsrc%5Etfw">November 29, 2026</a></blockquote>
 <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
@@ -93,12 +93,11 @@ tokuhiromさんのmutsuのトークの中で、同時期にRakuの実装がmutsu
 
 5つ書いたので、ここまでにする。改めて、YAPC::Tokyo 2026 ありがとうございました。
 
-YAPC::Japan が、[現状の運営体制で同内容、同規模開催は最後という話](https://blog.perlassociation.org/)があるが、おつかれさまでした。運営した人は、のんびり過ごしてほしい。
+YAPC::Japan が、[現状の運営体制で同内容、同規模開催は最後という話](https://blog.perlassociation.org/entry/2026/08/26/100000)があるが、おつかれさまでした。運営した人は、のんびり過ごしてほしい。
 
-こういった前置きは、karupanerura、papix、xtetsuji が入れたに違いないと思う。
-技術コミュニティに関わる人に残されている課題だと思っている。
+「現状の〜」といった前置きは、karupanerura、papix、xtetsuji が入れたに違いないと思う。技術コミュニティに関わる人に残されている課題だと思っている。
 
-何かしらできることを引き続きやっていきたい。がんばっていきましょう！
+何かしらできることを引き続きやっていきたい。[がんばろう！](https://x.com/mad_p/status/2126905964783956326)
 
 - [YAPC::Japan のイベントページ（connpass）](https://yapcjapan.connpass.com/event/414188/)
 - [神奈川Perl Mongers のイベントページ（connpass）](https://kanagawapm.connpass.com/event/410635/)
