@@ -30,6 +30,14 @@ export const Activities = () => {
     { date: '2025-11-14', url: 'https://speakerdeck.com/kfly8/puroziekutonokong-qi-wodu-ndekai-fa-sitekureruperlnoaiturugahosii', title: 'YAPC::Fukuoka 2025 LT「プロジェクトの空気を読んで開発してくれるPerlのAIツールがほしい」' },
     { date: '2025-11-15', url: 'https://speakerdeck.com/kfly8/perlnosheng-kinokori-yapc-fukuoka-2025', title: 'YAPC::Fukuoka 2025 登壇「Perlの生きのこり」' },
     { date: '2025-12-20', url: 'https://github.com/piconic-ai/barefootjs', title: 'BarefootJS の開発を開始' },
+    { date: '2026-08-08', url: 'https://github.com/piconic-ai/agent-koans', title: 'agent-koans をリリース' },
+    { date: '2026-09-03', url: 'https://slide.community/@kfly8/barefootjs-testing', title: 'ToKyoto.js #3 登壇「BarefootJSの事例からみるテスト技法六選」' },
+    { date: '2026-09-12', url: 'https://koma.piconic.ai/', title: 'koma をリリース' },
+    { date: '2026-09-12', url: 'https://sora.piconic.ai/', title: 'sora をリリース' },
+    { date: '2026-09-25', url: 'https://edit.piconic.ai/', title: 'pedit をリリース' },
+    { date: '2026-09-26', url: 'https://peitho-studio.piconic.ai/', title: 'Peitho Studio をリリース' },
+    { date: '2026-11-27', url: 'https://slide.community/', title: 'slide.community をリリース' },
+    { date: '2026-12-08', url: 'https://perladvent.org/2026/2026-12-08.html', title: 'Perl Advent Calendar 2026 に寄稿「Perl meets TSX islands」' },
   ]
 
   const formatMMDD = (date: Date) => {
