@@ -27,6 +27,9 @@ app.get('/sitemap.xml', (c) =>
 // each component's scope id from where it renders, not from a random
 // suffix), so a hash of the body is a stable validator: a reader who
 // already has the page gets a 304 instead of the whole document.
+// On kobaken.co the zone's HTML features (Email Obfuscation, Automatic
+// HTTPS Rewrites, Server-side Excludes) drop the ETag from text/html, so
+// in production only the other responses (the .md pages) keep it.
 app.use('*', etag())
 
 app.use('*', renderer)

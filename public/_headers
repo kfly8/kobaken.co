@@ -1,0 +1,15 @@
+# Workers Assets serves every file with `max-age=0, must-revalidate` by
+# default, so each page view revalidates every script and stylesheet.
+# The files below never change under the same URL, so they can be kept.
+
+# Vite puts a content hash in each file name.
+/components/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# renderer.tsx loads these with ?v=<assetVersion>, which changes whenever
+# any of them changes. _headers matches the path only, not the query:
+# load any new stylesheet or script here with ?v= as well.
+/static/*.css
+  Cache-Control: public, max-age=31536000, immutable
+/static/script.js
+  Cache-Control: public, max-age=31536000, immutable
