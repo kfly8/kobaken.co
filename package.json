@@ -9,19 +9,19 @@
     "cf-typegen": "wrangler types --env-interface CloudflareBindings --include-runtime=false"
   },
   "dependencies": {
-    "@barefootjs/client": "^0.31.9",
-    "@barefootjs/hono": "^0.31.9",
-    "@barefootjs/jsx": "^0.31.9",
-    "@barefootjs/router": "^0.31.9",
-    "@barefootjs/shared": "^0.31.9",
+    "@barefootjs/client": "^0.43.0",
+    "@barefootjs/hono": "^0.43.0",
+    "@barefootjs/jsx": "^0.43.0",
+    "@barefootjs/router": "^0.43.0",
+    "@barefootjs/shared": "^0.43.0",
     "@cf-wasm/og": "^0.5.0",
-    "hono": "^4.7.10",
+    "hono": "^4.13.3",
     "marked": "^18.0.10"
   },
   "devDependencies": {
-    "@barefootjs/cli": "^0.31.9",
-    "@barefootjs/test": "^0.31.9",
-    "@barefootjs/vite": "^0.31.9",
+    "@barefootjs/cli": "^0.43.0",
+    "@barefootjs/test": "^0.43.0",
+    "@barefootjs/vite": "^0.43.0",
     "@cloudflare/workers-types": "^5.20260821.1",
     "@types/node": "^26.2.0",
     "@unocss/cli": "^66.0.0",

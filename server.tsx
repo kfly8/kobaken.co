@@ -1,6 +1,7 @@
 import { Hono } from 'hono'
 import type { Context } from 'hono'
 import { cors } from 'hono/cors'
+import { etag } from 'hono/etag'
 import { setCookie } from 'hono/cookie'
 import { languageDetector } from 'hono/language'
 import { renderer } from './renderer'
@@ -21,6 +22,12 @@ app.use('/api/*', cors())
 app.get('/sitemap.xml', (c) =>
   c.body(renderSitemap(blogPosts, diaryPosts), 200, { 'Content-Type': 'application/xml; charset=utf-8' }),
 )
+
+// A page renders to the same bytes on every request (BarefootJS derives
+// each component's scope id from where it renders, not from a random
+// suffix), so a hash of the body is a stable validator: a reader who
+// already has the page gets a 304 instead of the whole document.
+app.use('*', etag())
 
 app.use('*', renderer)
 
