@@ -29,6 +29,6 @@
     "concurrently": "^10.0.5",
     "unocss": "^66.0.0",
     "vite": "^6.1.1",
-    "wrangler": "^4.127.0"
+    "wrangler": "^4.172.1"
   }
 }
